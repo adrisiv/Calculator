@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Calculator</title>
+</head>
+<body>
+    <div id="main-calculator">
+        <h1 id="screen">0</h1>
+            <div class="buttons">
+                <h1 onclick = action('ac')>AC</h1>
+                <h1 onclick = action('delete')><img src="/backspace_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.png" alt=""></h1>
+                <h1>%</h1>
+                <h1 onclick = action('divide')>÷</h1>
+            </div>
+            <div class="buttons">
+                <h1 id="seven" onclick=gettingValues(7)>7</h1>
+                <h1 id="eight" onclick=gettingValues(8)>8</h1>
+                <h1 id="nine" onclick=gettingValues(9)>9</h1>
+                <h1 id="multiply" onclick = action('multiply')>X</h1>
+            </div>
+            <div class="buttons">
+                <h1 id="four" onclick=gettingValues(4)>4</h1>
+                <h1 id="five" onclick=gettingValues(5)>5</h1>
+                <h1 id="six" onclick=gettingValues(6)>6</h1>
+                <h1 id="substract" onclick = action('substract')>-</h1>
+            </div>
+            <div class="buttons">
+                <h1 id="one" onclick=gettingValues(1)>1</h1>
+                <h1 id="two" onclick=gettingValues(2)>2</h1>
+                <h1 id="three" onclick=gettingValues(3)>3</h1>
+                <h1 id="add" onclick = action('plus')>+</h1>
+            </div>
+            <div id="last-buttons">
+                <h1 id="zero" onclick='gettingValues(0)'>0</h1>
+                <h1 id="comma" onclick=gettingValues('.')>,</h1>
+                <h1 id="more-space" onclick="result()">=</h1>
+            </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
